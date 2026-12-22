@@ -23,6 +23,7 @@ playsey.app
 sayyourname.app
 seysays.org
 siliconwat.com
+mcp.siliconwat.com
 siliconwat.dev
 ocr.siliconwat.dev
 siliconwat.org
