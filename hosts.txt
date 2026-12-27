@@ -20,6 +20,7 @@ playsey.app
 sayyourname.app
 seysays.org
 siliconwat.com
+buddha.siliconwat.com
 mcp.siliconwat.com
 audiobook.siliconwat.com
 siliconwat.dev
